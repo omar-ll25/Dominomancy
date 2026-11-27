@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 0ccc333d77e462446b829d7c9ea29659
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5805109330721113544
+    second: Dimmed Ornate Fantasy UI Button_0
+  - first:
+      213: 2739675662775083435
+    second: Dimmed Ornate Fantasy UI Button_1
+  - first:
+      213: 6764535000809492825
+    second: Dimmed Ornate Fantasy UI Button_2
+  - first:
+      213: -8259477278827441682
+    second: Dimmed Ornate Fantasy UI Button_3
+  - first:
+      213: 6956221070153278513
+    second: Dimmed Ornate Fantasy UI Button_4
+  - first:
+      213: 7938599302380787442
+    second: Dimmed Ornate Fantasy UI Button_5
+  - first:
+      213: 5969262918651378963
+    second: Dimmed Ornate Fantasy UI Button_6
+  - first:
+      213: -767458792453507348
+    second: Dimmed Ornate Fantasy UI Button_7
+  - first:
+      213: -6272226399307755765
+    second: Dimmed Ornate Fantasy UI Button_8
+  - first:
+      213: -1484264762085014135
+    second: Dimmed Ornate Fantasy UI Button_9
+  - first:
+      213: -8851886248879924808
+    second: Dimmed Ornate Fantasy UI Button_10
+  - first:
+      213: -1268690922991451022
+    second: Dimmed Ornate Fantasy UI Button_11
+  - first:
+      213: 3327287317143919451
+    second: Dimmed Ornate Fantasy UI Button_12
+  - first:
+      213: -1265236444581825875
+    second: Dimmed Ornate Fantasy UI Button_13
+  - first:
+      213: -3647033484630753612
+    second: Dimmed Ornate Fantasy UI Button_14
+  - first:
+      213: 7707559451667886435
+    second: Dimmed Ornate Fantasy UI Button_15
+  - first:
+      213: 7691539708714427988
+    second: Dimmed Ornate Fantasy UI Button_16
+  - first:
+      213: 439681233540291499
+    second: Dimmed Ornate Fantasy UI Button_17
+  - first:
+      213: -5965603664694639624
+    second: Dimmed Ornate Fantasy UI Button_18
+  - first:
+      213: -1857962075640075294
+    second: Dimmed Ornate Fantasy UI Button_19
+  - first:
+      213: 8619383084150543445
+    second: Dimmed Ornate Fantasy UI Button_20
+  - first:
+      213: -8114069501847684803
+    second: Dimmed Ornate Fantasy UI Button_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 0
+        width: 2066
+        height: 702
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83aff0c02db107fa0800000000000000
+      internalID: -5805109330721113544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_1
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 626
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1ed77ff78450620800000000000000
+      internalID: 2739675662775083435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_2
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 609
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95152f14eb470ed50800000000000000
+      internalID: 6764535000809492825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_3
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 612
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1941dec21706d80800000000000000
+      internalID: -8259477278827441682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_4
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 128
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134e2992536798060800000000000000
+      internalID: 6956221070153278513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_5
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 95
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6129841029b2e60800000000000000
+      internalID: 7938599302380787442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_6
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 89
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d702d7ff417d250800000000000000
+      internalID: 5969262918651378963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_7
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 82
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6fe006b407955f0800000000000000
+      internalID: -767458792453507348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_8
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 87
+        width: 80
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f0f6e425394f8a0800000000000000
+      internalID: -6272226399307755765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_9
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 87
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9850b471015d66be0800000000000000
+      internalID: -1484264762085014135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_10
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 94
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9d85f1b58c72580800000000000000
+      internalID: -8851886248879924808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_11
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 95
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274055dc354b46ee0800000000000000
+      internalID: -1268690922991451022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_12
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 98
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b960caf26ec2e20800000000000000
+      internalID: 3327287317143919451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_13
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da272db382af07ee0800000000000000
+      internalID: -1265236444581825875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_14
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 95
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bef0a85e52236dc0800000000000000
+      internalID: -3647033484630753612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_15
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 98
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3617ed12c70c6fa60800000000000000
+      internalID: 7707559451667886435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_16
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 85
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4562cb11d96ddba60800000000000000
+      internalID: 7691539708714427988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_17
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 81
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab139b90cf0a1600800000000000000
+      internalID: 439681233540291499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_18
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 83
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f38b17f21be53da0800000000000000
+      internalID: -5965603664694639624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_19
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 53
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb635b06513736e0800000000000000
+      internalID: -1857962075640075294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_20
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 13
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554ddc16f333e9770800000000000000
+      internalID: 8619383084150543445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dimmed Ornate Fantasy UI Button_21
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 23
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39b98b37c8056f80800000000000000
+      internalID: -8114069501847684803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dimmed Ornate Fantasy UI Button_0: -5805109330721113544
+      Dimmed Ornate Fantasy UI Button_1: 2739675662775083435
+      Dimmed Ornate Fantasy UI Button_10: -8851886248879924808
+      Dimmed Ornate Fantasy UI Button_11: -1268690922991451022
+      Dimmed Ornate Fantasy UI Button_12: 3327287317143919451
+      Dimmed Ornate Fantasy UI Button_13: -1265236444581825875
+      Dimmed Ornate Fantasy UI Button_14: -3647033484630753612
+      Dimmed Ornate Fantasy UI Button_15: 7707559451667886435
+      Dimmed Ornate Fantasy UI Button_16: 7691539708714427988
+      Dimmed Ornate Fantasy UI Button_17: 439681233540291499
+      Dimmed Ornate Fantasy UI Button_18: -5965603664694639624
+      Dimmed Ornate Fantasy UI Button_19: -1857962075640075294
+      Dimmed Ornate Fantasy UI Button_2: 6764535000809492825
+      Dimmed Ornate Fantasy UI Button_20: 8619383084150543445
+      Dimmed Ornate Fantasy UI Button_21: -8114069501847684803
+      Dimmed Ornate Fantasy UI Button_3: -8259477278827441682
+      Dimmed Ornate Fantasy UI Button_4: 6956221070153278513
+      Dimmed Ornate Fantasy UI Button_5: 7938599302380787442
+      Dimmed Ornate Fantasy UI Button_6: 5969262918651378963
+      Dimmed Ornate Fantasy UI Button_7: -767458792453507348
+      Dimmed Ornate Fantasy UI Button_8: -6272226399307755765
+      Dimmed Ornate Fantasy UI Button_9: -1484264762085014135
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

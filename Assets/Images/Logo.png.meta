@@ -1,0 +1,1729 @@
+fileFormatVersion: 2
+guid: 2a3d2583baf94a249b2a8047c952809c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2361430628631091798
+    second: Dominomancy Fantasy Logo_0
+  - first:
+      213: 6236889280968358217
+    second: Dominomancy Fantasy Logo_1
+  - first:
+      213: 457745770422644841
+    second: Dominomancy Fantasy Logo_2
+  - first:
+      213: 4305636501106606409
+    second: Dominomancy Fantasy Logo_3
+  - first:
+      213: 647801520872415270
+    second: Dominomancy Fantasy Logo_4
+  - first:
+      213: -3091242368039680733
+    second: Dominomancy Fantasy Logo_5
+  - first:
+      213: 5164525851120228310
+    second: Dominomancy Fantasy Logo_6
+  - first:
+      213: -1218914110098121460
+    second: Dominomancy Fantasy Logo_7
+  - first:
+      213: 4599225353015020933
+    second: Dominomancy Fantasy Logo_8
+  - first:
+      213: -6670643352089284950
+    second: Dominomancy Fantasy Logo_9
+  - first:
+      213: -1914290556481717478
+    second: Dominomancy Fantasy Logo_10
+  - first:
+      213: -6206643471230232595
+    second: Dominomancy Fantasy Logo_11
+  - first:
+      213: 4759136925288739145
+    second: Dominomancy Fantasy Logo_12
+  - first:
+      213: 5738888201604015290
+    second: Dominomancy Fantasy Logo_13
+  - first:
+      213: -1563456022983868853
+    second: Dominomancy Fantasy Logo_14
+  - first:
+      213: -7342047882065884498
+    second: Dominomancy Fantasy Logo_15
+  - first:
+      213: 2251157976345902388
+    second: Dominomancy Fantasy Logo_16
+  - first:
+      213: 3724327754555893758
+    second: Dominomancy Fantasy Logo_17
+  - first:
+      213: -401452300932238121
+    second: Dominomancy Fantasy Logo_18
+  - first:
+      213: 8895174150353556434
+    second: Dominomancy Fantasy Logo_19
+  - first:
+      213: -5159437179166837479
+    second: Dominomancy Fantasy Logo_20
+  - first:
+      213: 1921742270487849887
+    second: Dominomancy Fantasy Logo_21
+  - first:
+      213: 1830138884848556205
+    second: Dominomancy Fantasy Logo_22
+  - first:
+      213: -7411608983523350101
+    second: Dominomancy Fantasy Logo_23
+  - first:
+      213: 5955998230314129562
+    second: Dominomancy Fantasy Logo_24
+  - first:
+      213: -5339198089522461817
+    second: Dominomancy Fantasy Logo_25
+  - first:
+      213: -246848877117366891
+    second: Dominomancy Fantasy Logo_26
+  - first:
+      213: 2365280235384814513
+    second: Dominomancy Fantasy Logo_27
+  - first:
+      213: -2540984152321182986
+    second: Dominomancy Fantasy Logo_28
+  - first:
+      213: 2788819761373891324
+    second: Dominomancy Fantasy Logo_29
+  - first:
+      213: 7521619031583515888
+    second: Dominomancy Fantasy Logo_30
+  - first:
+      213: 6746181029322171584
+    second: Dominomancy Fantasy Logo_31
+  - first:
+      213: -4648181203241816449
+    second: Dominomancy Fantasy Logo_32
+  - first:
+      213: 4855440564335199103
+    second: Dominomancy Fantasy Logo_33
+  - first:
+      213: 7799845133026016340
+    second: Dominomancy Fantasy Logo_34
+  - first:
+      213: 8044650711209443863
+    second: Dominomancy Fantasy Logo_35
+  - first:
+      213: 931236303440956146
+    second: Dominomancy Fantasy Logo_36
+  - first:
+      213: -3374130318236851576
+    second: Dominomancy Fantasy Logo_37
+  - first:
+      213: 5014572287847684793
+    second: Dominomancy Fantasy Logo_38
+  - first:
+      213: -374968975516032877
+    second: Dominomancy Fantasy Logo_39
+  - first:
+      213: 6022784228847843237
+    second: Dominomancy Fantasy Logo_40
+  - first:
+      213: 2115510804185059495
+    second: Dominomancy Fantasy Logo_41
+  - first:
+      213: 5153673063072256093
+    second: Dominomancy Fantasy Logo_42
+  - first:
+      213: -143864822693977547
+    second: Dominomancy Fantasy Logo_43
+  - first:
+      213: -7565677301588592685
+    second: Dominomancy Fantasy Logo_44
+  - first:
+      213: -672893191736532312
+    second: Dominomancy Fantasy Logo_45
+  - first:
+      213: 6777894156358618352
+    second: Dominomancy Fantasy Logo_46
+  - first:
+      213: 2323025261227566882
+    second: Dominomancy Fantasy Logo_47
+  - first:
+      213: -1659837909457957075
+    second: Dominomancy Fantasy Logo_48
+  - first:
+      213: 9213637550738580648
+    second: Dominomancy Fantasy Logo_49
+  - first:
+      213: -7699699229926499673
+    second: Dominomancy Fantasy Logo_50
+  - first:
+      213: 6626054671676548545
+    second: Dominomancy Fantasy Logo_51
+  - first:
+      213: 4435329291950284504
+    second: Dominomancy Fantasy Logo_52
+  - first:
+      213: 5695768471546914599
+    second: Dominomancy Fantasy Logo_53
+  - first:
+      213: -2277215203300391435
+    second: Dominomancy Fantasy Logo_54
+  - first:
+      213: -344577968419926148
+    second: Dominomancy Fantasy Logo_55
+  - first:
+      213: 6962159205281268920
+    second: Dominomancy Fantasy Logo_56
+  - first:
+      213: 7069953219348095470
+    second: Dominomancy Fantasy Logo_57
+  - first:
+      213: -3702354464290537832
+    second: Dominomancy Fantasy Logo_58
+  - first:
+      213: -4496742856577560874
+    second: Dominomancy Fantasy Logo_59
+  - first:
+      213: 6342650948586450503
+    second: Dominomancy Fantasy Logo_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 107, y: 248, z: 106, w: 240}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_0
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 55
+        width: 1916
+        height: 566
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa567baca538a3fd0800000000000000
+      internalID: -2361430628631091798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_1
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 594
+        width: 188
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9497f8fa1c1ed8650800000000000000
+      internalID: 6236889280968358217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_2
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 628
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960ba7b5a5d3a5600800000000000000
+      internalID: 457745770422644841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_3
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 626
+        width: 48
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9414a64e591b0cb30800000000000000
+      internalID: 4305636501106606409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_4
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 601
+        width: 101
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620ee801d047df800800000000000000
+      internalID: 647801520872415270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_5
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 596
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3258b52c173b915d0800000000000000
+      internalID: -3091242368039680733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_6
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 612
+        width: 116
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7d75516e41ca740800000000000000
+      internalID: 5164525851120228310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_7
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 600
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0dd3ef231c851fe0800000000000000
+      internalID: -1218914110098121460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_8
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 618
+        width: 51
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d4e60471bb3df30800000000000000
+      internalID: 4599225353015020933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_9
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 596
+        width: 104
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaea56fb63d1d63a0800000000000000
+      internalID: -6670643352089284950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_10
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 626
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1bb50891e21f65e0800000000000000
+      internalID: -1914290556481717478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_11
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 614
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de713d9a5a29dd9a0800000000000000
+      internalID: -6206643471230232595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_12
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 578
+        width: 33
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941b74d81d9db0240800000000000000
+      internalID: 4759136925288739145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_13
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 565
+        width: 48
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4a946d960a4af40800000000000000
+      internalID: 5738888201604015290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_14
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 610
+        width: 188
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ef918d70d7d4ae0800000000000000
+      internalID: -1563456022983868853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_15
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 586
+        width: 35
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaacd81e95ecb1a90800000000000000
+      internalID: -7342047882065884498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_16
+      rect:
+        serializedVersion: 2
+        x: 1874
+        y: 614
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d72699048bd3f10800000000000000
+      internalID: 2251157976345902388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_17
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 616
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7ae654c587fa330800000000000000
+      internalID: 3724327754555893758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_18
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 610
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4bba06241cd6af0800000000000000
+      internalID: -401452300932238121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_19
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 488
+        width: 168
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d39f07d2c1027b70800000000000000
+      internalID: 8895174150353556434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_20
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 590
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91531dea83ff568b0800000000000000
+      internalID: -5159437179166837479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_21
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 610
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9be746c9666baa10800000000000000
+      internalID: 1921742270487849887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_22
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 566
+        width: 51
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da817098e95f56910800000000000000
+      internalID: 1830138884848556205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_23
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 586
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba92ffad5eca42990800000000000000
+      internalID: -7411608983523350101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_24
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 587
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a989ab095d4f7a250800000000000000
+      internalID: 5955998230314129562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_25
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 588
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783c19830ab57e5b0800000000000000
+      internalID: -5339198089522461817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_26
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 582
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d173e0144039cf0800000000000000
+      internalID: -246848877117366891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_27
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 592
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb3d50a7d923d020800000000000000
+      internalID: 2365280235384814513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_28
+      rect:
+        serializedVersion: 2
+        x: 2033
+        y: 380
+        width: 112
+        height: 217
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2bffc406c9cbcd0800000000000000
+      internalID: -2540984152321182986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_29
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 580
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfac7431cc0e3b620800000000000000
+      internalID: 2788819761373891324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_30
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 570
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f46a5178a8226860800000000000000
+      internalID: 7521619031583515888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_31
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 578
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c42a3347ef3f9d50800000000000000
+      internalID: 6746181029322171584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_32
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 554
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7eaf11a2d75e7fb0800000000000000
+      internalID: -4648181203241816449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_33
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 554
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73c831d77df16340800000000000000
+      internalID: 4855440564335199103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_34
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 536
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c3319b2dd9e3c60800000000000000
+      internalID: 7799845133026016340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_35
+      rect:
+        serializedVersion: 2
+        x: 2089
+        y: 534
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7128bbf033754af60800000000000000
+      internalID: 8044650711209443863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_36
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 517
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2facb8ceb7a6cec00800000000000000
+      internalID: 931236303440956146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_37
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 456
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882ed9b3a5eac21d0800000000000000
+      internalID: -3374130318236851576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_38
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 152
+        width: 143
+        height: 286
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9baddad6de6579540800000000000000
+      internalID: 5014572287847684793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_39
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 297
+        width: 174
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390239414b7dbcaf0800000000000000
+      internalID: -374968975516032877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_40
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 256
+        width: 62
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7fc47985a359350800000000000000
+      internalID: 6022784228847843237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_41
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 276
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a093f13eddcb5d10800000000000000
+      internalID: 2115510804185059495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_42
+      rect:
+        serializedVersion: 2
+        x: 2037
+        y: 278
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50dbe47856858740800000000000000
+      internalID: 5153673063072256093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_43
+      rect:
+        serializedVersion: 2
+        x: 2061
+        y: 283
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532a6abb4b3e00ef0800000000000000
+      internalID: -143864822693977547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_44
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 212
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d773913490510790800000000000000
+      internalID: -7565677301588592685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_45
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 183
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2e3ce053769a6f0800000000000000
+      internalID: -672893191736532312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_46
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 178
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc83fa03daef0e50800000000000000
+      internalID: 6777894156358618352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_47
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 168
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2276abbca2b0d3020800000000000000
+      internalID: 2323025261227566882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_48
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 178
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f080e273217f8e0800000000000000
+      internalID: -1659837909457957075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_49
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 162
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a429f4598a6ddf70800000000000000
+      internalID: 9213637550738580648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_50
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 150
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aad1ea585c252590800000000000000
+      internalID: -7699699229926499673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_51
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 158
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c529971e9974fb50800000000000000
+      internalID: 6626054671676548545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_52
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 152
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ded49cdd747d8d30800000000000000
+      internalID: 4435329291950284504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_53
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 110
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7276c655f3f6b0f40800000000000000
+      internalID: 5695768471546914599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_54
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 110
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5492a76d4b560e0800000000000000
+      internalID: -2277215203300391435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_55
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 114
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f87e2d920d73bf0800000000000000
+      internalID: -344577968419926148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_56
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 95
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4818cf8ee8e9060800000000000000
+      internalID: 6962159205281268920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_57
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 87
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee16fd9aef48d1260800000000000000
+      internalID: 7069953219348095470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_58
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 91
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e716b0b389e9cc0800000000000000
+      internalID: -3702354464290537832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_59
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 85
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de4b6b523c5891c0800000000000000
+      internalID: -4496742856577560874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dominomancy Fantasy Logo_60
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 63
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e2ac4de6f950850800000000000000
+      internalID: 6342650948586450503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dominomancy Fantasy Logo_0: -2361430628631091798
+      Dominomancy Fantasy Logo_1: 6236889280968358217
+      Dominomancy Fantasy Logo_10: -1914290556481717478
+      Dominomancy Fantasy Logo_11: -6206643471230232595
+      Dominomancy Fantasy Logo_12: 4759136925288739145
+      Dominomancy Fantasy Logo_13: 5738888201604015290
+      Dominomancy Fantasy Logo_14: -1563456022983868853
+      Dominomancy Fantasy Logo_15: -7342047882065884498
+      Dominomancy Fantasy Logo_16: 2251157976345902388
+      Dominomancy Fantasy Logo_17: 3724327754555893758
+      Dominomancy Fantasy Logo_18: -401452300932238121
+      Dominomancy Fantasy Logo_19: 8895174150353556434
+      Dominomancy Fantasy Logo_2: 457745770422644841
+      Dominomancy Fantasy Logo_20: -5159437179166837479
+      Dominomancy Fantasy Logo_21: 1921742270487849887
+      Dominomancy Fantasy Logo_22: 1830138884848556205
+      Dominomancy Fantasy Logo_23: -7411608983523350101
+      Dominomancy Fantasy Logo_24: 5955998230314129562
+      Dominomancy Fantasy Logo_25: -5339198089522461817
+      Dominomancy Fantasy Logo_26: -246848877117366891
+      Dominomancy Fantasy Logo_27: 2365280235384814513
+      Dominomancy Fantasy Logo_28: -2540984152321182986
+      Dominomancy Fantasy Logo_29: 2788819761373891324
+      Dominomancy Fantasy Logo_3: 4305636501106606409
+      Dominomancy Fantasy Logo_30: 7521619031583515888
+      Dominomancy Fantasy Logo_31: 6746181029322171584
+      Dominomancy Fantasy Logo_32: -4648181203241816449
+      Dominomancy Fantasy Logo_33: 4855440564335199103
+      Dominomancy Fantasy Logo_34: 7799845133026016340
+      Dominomancy Fantasy Logo_35: 8044650711209443863
+      Dominomancy Fantasy Logo_36: 931236303440956146
+      Dominomancy Fantasy Logo_37: -3374130318236851576
+      Dominomancy Fantasy Logo_38: 5014572287847684793
+      Dominomancy Fantasy Logo_39: -374968975516032877
+      Dominomancy Fantasy Logo_4: 647801520872415270
+      Dominomancy Fantasy Logo_40: 6022784228847843237
+      Dominomancy Fantasy Logo_41: 2115510804185059495
+      Dominomancy Fantasy Logo_42: 5153673063072256093
+      Dominomancy Fantasy Logo_43: -143864822693977547
+      Dominomancy Fantasy Logo_44: -7565677301588592685
+      Dominomancy Fantasy Logo_45: -672893191736532312
+      Dominomancy Fantasy Logo_46: 6777894156358618352
+      Dominomancy Fantasy Logo_47: 2323025261227566882
+      Dominomancy Fantasy Logo_48: -1659837909457957075
+      Dominomancy Fantasy Logo_49: 9213637550738580648
+      Dominomancy Fantasy Logo_5: -3091242368039680733
+      Dominomancy Fantasy Logo_50: -7699699229926499673
+      Dominomancy Fantasy Logo_51: 6626054671676548545
+      Dominomancy Fantasy Logo_52: 4435329291950284504
+      Dominomancy Fantasy Logo_53: 5695768471546914599
+      Dominomancy Fantasy Logo_54: -2277215203300391435
+      Dominomancy Fantasy Logo_55: -344577968419926148
+      Dominomancy Fantasy Logo_56: 6962159205281268920
+      Dominomancy Fantasy Logo_57: 7069953219348095470
+      Dominomancy Fantasy Logo_58: -3702354464290537832
+      Dominomancy Fantasy Logo_59: -4496742856577560874
+      Dominomancy Fantasy Logo_6: 5164525851120228310
+      Dominomancy Fantasy Logo_60: 6342650948586450503
+      Dominomancy Fantasy Logo_7: -1218914110098121460
+      Dominomancy Fantasy Logo_8: 4599225353015020933
+      Dominomancy Fantasy Logo_9: -6670643352089284950
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

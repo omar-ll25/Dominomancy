@@ -1,0 +1,932 @@
+fileFormatVersion: 2
+guid: 76ca938ced7df5d478d465752e719498
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1403923211480793028
+    second: Ornate Teal-Edged Slate Button_0
+  - first:
+      213: -7652619690027866206
+    second: Ornate Teal-Edged Slate Button_1
+  - first:
+      213: -5430769154454943712
+    second: Ornate Teal-Edged Slate Button_2
+  - first:
+      213: -1298833581096968287
+    second: Ornate Teal-Edged Slate Button_3
+  - first:
+      213: 957545148567200170
+    second: Ornate Teal-Edged Slate Button_4
+  - first:
+      213: 7043431201228353220
+    second: Ornate Teal-Edged Slate Button_5
+  - first:
+      213: -2553898834889469846
+    second: Ornate Teal-Edged Slate Button_6
+  - first:
+      213: 674957375125055747
+    second: Ornate Teal-Edged Slate Button_7
+  - first:
+      213: 2250177617677665263
+    second: Ornate Teal-Edged Slate Button_8
+  - first:
+      213: -7995689161040011838
+    second: Ornate Teal-Edged Slate Button_9
+  - first:
+      213: -5932347741383951622
+    second: Ornate Teal-Edged Slate Button_10
+  - first:
+      213: 7481177272704095033
+    second: Ornate Teal-Edged Slate Button_11
+  - first:
+      213: 2381478328088540089
+    second: Ornate Teal-Edged Slate Button_12
+  - first:
+      213: 6187202841727081073
+    second: Ornate Teal-Edged Slate Button_13
+  - first:
+      213: 6486168281218081050
+    second: Ornate Teal-Edged Slate Button_14
+  - first:
+      213: -4277291200637333999
+    second: Ornate Teal-Edged Slate Button_15
+  - first:
+      213: -8109038789344953365
+    second: Ornate Teal-Edged Slate Button_16
+  - first:
+      213: 1650449828686614326
+    second: Ornate Teal-Edged Slate Button_17
+  - first:
+      213: 505136051285776388
+    second: Ornate Teal-Edged Slate Button_18
+  - first:
+      213: -8688390373584567081
+    second: Ornate Teal-Edged Slate Button_19
+  - first:
+      213: 2468477015338589813
+    second: Ornate Teal-Edged Slate Button_20
+  - first:
+      213: 7906468688695078379
+    second: Ornate Teal-Edged Slate Button_21
+  - first:
+      213: -4558352815147395132
+    second: Ornate Teal-Edged Slate Button_22
+  - first:
+      213: 1995490102009883352
+    second: Ornate Teal-Edged Slate Button_23
+  - first:
+      213: -7561485558526322288
+    second: Ornate Teal-Edged Slate Button_24
+  - first:
+      213: 1010143666807512165
+    second: Ornate Teal-Edged Slate Button_25
+  - first:
+      213: 4781720075707169936
+    second: Ornate Teal-Edged Slate Button_26
+  - first:
+      213: 6706679890645269262
+    second: Ornate Teal-Edged Slate Button_27
+  - first:
+      213: 8698362438063946319
+    second: Ornate Teal-Edged Slate Button_28
+  - first:
+      213: -7120705333307809262
+    second: Ornate Teal-Edged Slate Button_29
+  - first:
+      213: 6837884540607829804
+    second: Ornate Teal-Edged Slate Button_30
+  - first:
+      213: -7704057518322186409
+    second: Ornate Teal-Edged Slate Button_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_2
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 642
+        width: 32
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028809b3a3802a4b0800000000000000
+      internalID: -5430769154454943712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_3
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 665
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afdd505dbd99fde0800000000000000
+      internalID: -1298833581096968287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_4
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 648
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa12fb44d32e94d00800000000000000
+      internalID: 957545148567200170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_5
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 658
+        width: 53
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce6e1d1c5b4fb160800000000000000
+      internalID: 7043431201228353220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_6
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 645
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6011227a8abe8cd0800000000000000
+      internalID: -2553898834889469846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_7
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 665
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309ebd6182eed5900800000000000000
+      internalID: 674957375125055747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_8
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 667
+        width: 53
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3463f0f9c3a3f10800000000000000
+      internalID: 2250177617677665263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_9
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 659
+        width: 146
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdd4cd221b990190800000000000000
+      internalID: -7995689161040011838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_10
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 642
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afaf7bef8211cada0800000000000000
+      internalID: -5932347741383951622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_11
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 633
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933d041b71b72d760800000000000000
+      internalID: 7481177272704095033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_12
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 628
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3320afbe5bc0120800000000000000
+      internalID: 2381478328088540089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_13
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 602
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a1e6e043c5dd550800000000000000
+      internalID: 6187202841727081073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_14
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 152
+        width: 41
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11e863cfaf730a50800000000000000
+      internalID: 6486168281218081050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_15
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 99
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e8b19a05204a4c0800000000000000
+      internalID: -4277291200637333999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_16
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 120
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bebfa334f28e67f80800000000000000
+      internalID: -8109038789344953365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_17
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 95
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f487eef5397e610800000000000000
+      internalID: 1650449828686614326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_18
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408d124ff8a920700800000000000000
+      internalID: 505136051285776388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_19
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 95
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d481900df2ac6780800000000000000
+      internalID: -8688390373584567081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_20
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 93
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e197354cac14220800000000000000
+      internalID: 2468477015338589813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_21
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed2b61d16b69bd60800000000000000
+      internalID: 7906468688695078379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_22
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 95
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7dc3c044a7db0c0800000000000000
+      internalID: -4558352815147395132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_23
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 97
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da6b1bdca761bb10800000000000000
+      internalID: 1995490102009883352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_24
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 97
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099dacd62f4301790800000000000000
+      internalID: -7561485558526322288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_25
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 98
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c1c202050c40e00800000000000000
+      internalID: 1010143666807512165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_26
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 95
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c31eff2151c5240800000000000000
+      internalID: 4781720075707169936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_27
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 95
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0bba28b3d9e21d50800000000000000
+      internalID: 6706679890645269262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_28
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 94
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4af6603d8ac6b870800000000000000
+      internalID: 8698362438063946319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_29
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 95
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21265f9f93c2e2d90800000000000000
+      internalID: -7120705333307809262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_30
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 91
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c279012d2cb05ee50800000000000000
+      internalID: 6837884540607829804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Teal-Edged Slate Button_31
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 77
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7578a334180b51590800000000000000
+      internalID: -7704057518322186409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 598efa29aaa59b6468edde803ffbff1f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ornate Teal-Edged Slate Button_0: -1403923211480793028
+      Ornate Teal-Edged Slate Button_1: -7652619690027866206
+      Ornate Teal-Edged Slate Button_10: -5932347741383951622
+      Ornate Teal-Edged Slate Button_11: 7481177272704095033
+      Ornate Teal-Edged Slate Button_12: 2381478328088540089
+      Ornate Teal-Edged Slate Button_13: 6187202841727081073
+      Ornate Teal-Edged Slate Button_14: 6486168281218081050
+      Ornate Teal-Edged Slate Button_15: -4277291200637333999
+      Ornate Teal-Edged Slate Button_16: -8109038789344953365
+      Ornate Teal-Edged Slate Button_17: 1650449828686614326
+      Ornate Teal-Edged Slate Button_18: 505136051285776388
+      Ornate Teal-Edged Slate Button_19: -8688390373584567081
+      Ornate Teal-Edged Slate Button_2: -5430769154454943712
+      Ornate Teal-Edged Slate Button_20: 2468477015338589813
+      Ornate Teal-Edged Slate Button_21: 7906468688695078379
+      Ornate Teal-Edged Slate Button_22: -4558352815147395132
+      Ornate Teal-Edged Slate Button_23: 1995490102009883352
+      Ornate Teal-Edged Slate Button_24: -7561485558526322288
+      Ornate Teal-Edged Slate Button_25: 1010143666807512165
+      Ornate Teal-Edged Slate Button_26: 4781720075707169936
+      Ornate Teal-Edged Slate Button_27: 6706679890645269262
+      Ornate Teal-Edged Slate Button_28: 8698362438063946319
+      Ornate Teal-Edged Slate Button_29: -7120705333307809262
+      Ornate Teal-Edged Slate Button_3: -1298833581096968287
+      Ornate Teal-Edged Slate Button_30: 6837884540607829804
+      Ornate Teal-Edged Slate Button_31: -7704057518322186409
+      Ornate Teal-Edged Slate Button_32: -1517004442
+      Ornate Teal-Edged Slate Button_4: 957545148567200170
+      Ornate Teal-Edged Slate Button_5: 7043431201228353220
+      Ornate Teal-Edged Slate Button_6: -2553898834889469846
+      Ornate Teal-Edged Slate Button_7: 674957375125055747
+      Ornate Teal-Edged Slate Button_8: 2250177617677665263
+      Ornate Teal-Edged Slate Button_9: -7995689161040011838
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

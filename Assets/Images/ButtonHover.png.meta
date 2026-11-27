@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: 2b98e8ef18b8e284c81436969b1eff2b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4177351532321048622
+    second: Glowing Purple Silver Stone Button_0
+  - first:
+      213: 1188386326691930749
+    second: Glowing Purple Silver Stone Button_1
+  - first:
+      213: 2387734649644258850
+    second: Glowing Purple Silver Stone Button_2
+  - first:
+      213: 2935851367271893134
+    second: Glowing Purple Silver Stone Button_3
+  - first:
+      213: -1413533779528400334
+    second: Glowing Purple Silver Stone Button_4
+  - first:
+      213: 5989867283291379331
+    second: Glowing Purple Silver Stone Button_5
+  - first:
+      213: 8356317367970378798
+    second: Glowing Purple Silver Stone Button_6
+  - first:
+      213: -1491610522889385713
+    second: Glowing Purple Silver Stone Button_7
+  - first:
+      213: 688042190537829849
+    second: Glowing Purple Silver Stone Button_8
+  - first:
+      213: -788040310359720900
+    second: Glowing Purple Silver Stone Button_9
+  - first:
+      213: 4108093967709542129
+    second: Glowing Purple Silver Stone Button_10
+  - first:
+      213: 6096060068742614787
+    second: Glowing Purple Silver Stone Button_11
+  - first:
+      213: 648158442590792214
+    second: Glowing Purple Silver Stone Button_12
+  - first:
+      213: -276500610494644220
+    second: Glowing Purple Silver Stone Button_13
+  - first:
+      213: 9145088703616252913
+    second: Glowing Purple Silver Stone Button_14
+  - first:
+      213: 8143088629303777900
+    second: Glowing Purple Silver Stone Button_15
+  - first:
+      213: -2720691068247480540
+    second: Glowing Purple Silver Stone Button_16
+  - first:
+      213: 3685510446638374780
+    second: Glowing Purple Silver Stone Button_17
+  - first:
+      213: -8097879468569170306
+    second: Glowing Purple Silver Stone Button_18
+  - first:
+      213: -1948056887134468446
+    second: Glowing Purple Silver Stone Button_19
+  - first:
+      213: 184862649772443865
+    second: Glowing Purple Silver Stone Button_20
+  - first:
+      213: -1391812018241027
+    second: Glowing Purple Silver Stone Button_21
+  - first:
+      213: -3504340766022461175
+    second: Glowing Purple Silver Stone Button_22
+  - first:
+      213: -6971635802765104166
+    second: Glowing Purple Silver Stone Button_23
+  - first:
+      213: 851984588336816534
+    second: Glowing Purple Silver Stone Button_24
+  - first:
+      213: -3905964695356017335
+    second: Glowing Purple Silver Stone Button_25
+  - first:
+      213: -1898996954237251724
+    second: Glowing Purple Silver Stone Button_26
+  - first:
+      213: -7088623886022590747
+    second: Glowing Purple Silver Stone Button_27
+  - first:
+      213: 7956863918956630807
+    second: Glowing Purple Silver Stone Button_28
+  - first:
+      213: 7670791756870486132
+    second: Glowing Purple Silver Stone Button_29
+  - first:
+      213: 3665416011223257801
+    second: Glowing Purple Silver Stone Button_30
+  - first:
+      213: 3491770577376915118
+    second: Glowing Purple Silver Stone Button_31
+  - first:
+      213: 4858237321311689232
+    second: Glowing Purple Silver Stone Button_32
+  - first:
+      213: -5986669671333470304
+    second: Glowing Purple Silver Stone Button_33
+  - first:
+      213: -5644520335251437229
+    second: Glowing Purple Silver Stone Button_34
+  - first:
+      213: 5184774771731819811
+    second: Glowing Purple Silver Stone Button_35
+  - first:
+      213: 257082083495507249
+    second: Glowing Purple Silver Stone Button_36
+  - first:
+      213: -5299083192649786802
+    second: Glowing Purple Silver Stone Button_37
+  - first:
+      213: -5867383813301510857
+    second: Glowing Purple Silver Stone Button_38
+  - first:
+      213: 1645250155793596232
+    second: Glowing Purple Silver Stone Button_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 25
+        width: 2137
+        height: 667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e280ee9061fe8f930800000000000000
+      internalID: 4177351532321048622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_1
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 675
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72676a511ffd7010800000000000000
+      internalID: 1188386326691930749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_2
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 655
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22610f95300f22120800000000000000
+      internalID: 2387734649644258850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_3
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 675
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e880693834d3eb820800000000000000
+      internalID: 2935851367271893134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_4
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 656
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232c139448e126ce0800000000000000
+      internalID: -1413533779528400334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_5
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 671
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3861158fe88402350800000000000000
+      internalID: 5989867283291379331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_6
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 673
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e243d4c5f5a97f370800000000000000
+      internalID: 8356317367970378798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_7
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 680
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0981ffd12cbc4be0800000000000000
+      internalID: -1491610522889385713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_8
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 658
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd2d751aba6c8900800000000000000
+      internalID: 688042190537829849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_9
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 672
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cf15053815015f0800000000000000
+      internalID: -788040310359720900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_10
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 662
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f69041b2b1e20930800000000000000
+      internalID: 4108093967709542129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_11
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 629
+        width: 172
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30fc8de855e899450800000000000000
+      internalID: 6096060068742614787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_12
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 651
+        width: 99
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a6bc06ba8bef800800000000000000
+      internalID: 648158442590792214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_13
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 635
+        width: 206
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400c943e82ca92cf0800000000000000
+      internalID: -276500610494644220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_14
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 665
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fbfb7229b1e9ee70800000000000000
+      internalID: 9145088703616252913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_15
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 658
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a9c24e6ff020170800000000000000
+      internalID: 8143088629303777900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_16
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 661
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427e78563e92e3ad0800000000000000
+      internalID: -2720691068247480540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_17
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 643
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f1fdb7930952330800000000000000
+      internalID: 3685510446638374780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_18
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 659
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e610a178d8e9f80800000000000000
+      internalID: -8097879468569170306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_19
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 631
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6c818159c17f4e0800000000000000
+      internalID: -1948056887134468446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_20
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 628
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d88cebb993c09200800000000000000
+      internalID: 184862649772443865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_21
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 651
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df10f03872e0bfff0800000000000000
+      internalID: -1391812018241027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_22
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 645
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9099f4dd3a41e5fc0800000000000000
+      internalID: -3504340766022461175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_23
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 632
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb6ac8bc26cf3f90800000000000000
+      internalID: -6971635802765104166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_24
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 637
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6916ce5187bd2db00800000000000000
+      internalID: 851984588336816534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_25
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 636
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9457614edc93bc9c0800000000000000
+      internalID: -3905964695356017335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_26
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 623
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fc329d45865a5e0800000000000000
+      internalID: -1898996954237251724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_27
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 640
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee364ff12620ad90800000000000000
+      internalID: -7088623886022590747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_28
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 630
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7135887b3957c6e60800000000000000
+      internalID: 7956863918956630807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_29
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 637
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47882461670247a60800000000000000
+      internalID: 7670791756870486132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_30
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 635
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2ddf6217c2ed230800000000000000
+      internalID: 3665416011223257801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_31
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 628
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae26b507d2457030800000000000000
+      internalID: 3491770577376915118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_32
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 626
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a145b8a1deb6340800000000000000
+      internalID: 4858237321311689232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_33
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 618
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af509417a31beca0800000000000000
+      internalID: -5986669671333470304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_34
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 616
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3598ed939a2aaa1b0800000000000000
+      internalID: -5644520335251437229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_35
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 624
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d6b7d4f2504f740800000000000000
+      internalID: 5184774771731819811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_36
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 619
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135fdd8fac6519300800000000000000
+      internalID: 257082083495507249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_37
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 97
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4addda79efd576b0800000000000000
+      internalID: -5299083192649786802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_38
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d594f228dd29ea0800000000000000
+      internalID: -5867383813301510857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Glowing Purple Silver Stone Button_39
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 31
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84fbbbebc4a15d610800000000000000
+      internalID: 1645250155793596232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Glowing Purple Silver Stone Button_0: 4177351532321048622
+      Glowing Purple Silver Stone Button_1: 1188386326691930749
+      Glowing Purple Silver Stone Button_10: 4108093967709542129
+      Glowing Purple Silver Stone Button_11: 6096060068742614787
+      Glowing Purple Silver Stone Button_12: 648158442590792214
+      Glowing Purple Silver Stone Button_13: -276500610494644220
+      Glowing Purple Silver Stone Button_14: 9145088703616252913
+      Glowing Purple Silver Stone Button_15: 8143088629303777900
+      Glowing Purple Silver Stone Button_16: -2720691068247480540
+      Glowing Purple Silver Stone Button_17: 3685510446638374780
+      Glowing Purple Silver Stone Button_18: -8097879468569170306
+      Glowing Purple Silver Stone Button_19: -1948056887134468446
+      Glowing Purple Silver Stone Button_2: 2387734649644258850
+      Glowing Purple Silver Stone Button_20: 184862649772443865
+      Glowing Purple Silver Stone Button_21: -1391812018241027
+      Glowing Purple Silver Stone Button_22: -3504340766022461175
+      Glowing Purple Silver Stone Button_23: -6971635802765104166
+      Glowing Purple Silver Stone Button_24: 851984588336816534
+      Glowing Purple Silver Stone Button_25: -3905964695356017335
+      Glowing Purple Silver Stone Button_26: -1898996954237251724
+      Glowing Purple Silver Stone Button_27: -7088623886022590747
+      Glowing Purple Silver Stone Button_28: 7956863918956630807
+      Glowing Purple Silver Stone Button_29: 7670791756870486132
+      Glowing Purple Silver Stone Button_3: 2935851367271893134
+      Glowing Purple Silver Stone Button_30: 3665416011223257801
+      Glowing Purple Silver Stone Button_31: 3491770577376915118
+      Glowing Purple Silver Stone Button_32: 4858237321311689232
+      Glowing Purple Silver Stone Button_33: -5986669671333470304
+      Glowing Purple Silver Stone Button_34: -5644520335251437229
+      Glowing Purple Silver Stone Button_35: 5184774771731819811
+      Glowing Purple Silver Stone Button_36: 257082083495507249
+      Glowing Purple Silver Stone Button_37: -5299083192649786802
+      Glowing Purple Silver Stone Button_38: -5867383813301510857
+      Glowing Purple Silver Stone Button_39: 1645250155793596232
+      Glowing Purple Silver Stone Button_4: -1413533779528400334
+      Glowing Purple Silver Stone Button_5: 5989867283291379331
+      Glowing Purple Silver Stone Button_6: 8356317367970378798
+      Glowing Purple Silver Stone Button_7: -1491610522889385713
+      Glowing Purple Silver Stone Button_8: 688042190537829849
+      Glowing Purple Silver Stone Button_9: -788040310359720900
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

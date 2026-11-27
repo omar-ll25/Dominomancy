@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: 3e61e265d9c29f1428c9a8d62d3450e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2105897718678488999
+    second: Desaturated Charcoal Stone Banner_0
+  - first:
+      213: -8506242204650455911
+    second: Desaturated Charcoal Stone Banner_1
+  - first:
+      213: 2974820393986651516
+    second: Desaturated Charcoal Stone Banner_2
+  - first:
+      213: -4513859751857482316
+    second: Desaturated Charcoal Stone Banner_3
+  - first:
+      213: 6933166027794062637
+    second: Desaturated Charcoal Stone Banner_4
+  - first:
+      213: -7027563625741620054
+    second: Desaturated Charcoal Stone Banner_5
+  - first:
+      213: 8865670304647959493
+    second: Desaturated Charcoal Stone Banner_6
+  - first:
+      213: 4134208674239318454
+    second: Desaturated Charcoal Stone Banner_7
+  - first:
+      213: 9193191700404116658
+    second: Desaturated Charcoal Stone Banner_8
+  - first:
+      213: -8661340472306240419
+    second: Desaturated Charcoal Stone Banner_9
+  - first:
+      213: 4870041679136247870
+    second: Desaturated Charcoal Stone Banner_10
+  - first:
+      213: -2646810115882922657
+    second: Desaturated Charcoal Stone Banner_11
+  - first:
+      213: 1614930147853194446
+    second: Desaturated Charcoal Stone Banner_12
+  - first:
+      213: 3205142339673902776
+    second: Desaturated Charcoal Stone Banner_13
+  - first:
+      213: -2314249038155328204
+    second: Desaturated Charcoal Stone Banner_14
+  - first:
+      213: 5295942120206275615
+    second: Desaturated Charcoal Stone Banner_15
+  - first:
+      213: 5870518615963289805
+    second: Desaturated Charcoal Stone Banner_16
+  - first:
+      213: 2063528369009840188
+    second: Desaturated Charcoal Stone Banner_17
+  - first:
+      213: 7673842283155325194
+    second: Desaturated Charcoal Stone Banner_18
+  - first:
+      213: -6591004152344411678
+    second: Desaturated Charcoal Stone Banner_19
+  - first:
+      213: -5069266766995117644
+    second: Desaturated Charcoal Stone Banner_20
+  - first:
+      213: -5573896418965480511
+    second: Desaturated Charcoal Stone Banner_21
+  - first:
+      213: -5009140114179343470
+    second: Desaturated Charcoal Stone Banner_22
+  - first:
+      213: 4885933415297315223
+    second: Desaturated Charcoal Stone Banner_23
+  - first:
+      213: -2241509711514646498
+    second: Desaturated Charcoal Stone Banner_24
+  - first:
+      213: -871522852953188076
+    second: Desaturated Charcoal Stone Banner_25
+  - first:
+      213: 908977128901459076
+    second: Desaturated Charcoal Stone Banner_26
+  - first:
+      213: 1272739169518184900
+    second: Desaturated Charcoal Stone Banner_27
+  - first:
+      213: 1396808543940497764
+    second: Desaturated Charcoal Stone Banner_28
+  - first:
+      213: -6240837202116311700
+    second: Desaturated Charcoal Stone Banner_29
+  - first:
+      213: 5216522164486474987
+    second: Desaturated Charcoal Stone Banner_30
+  - first:
+      213: -4199072402643409990
+    second: Desaturated Charcoal Stone Banner_31
+  - first:
+      213: -5998921895292641052
+    second: Desaturated Charcoal Stone Banner_32
+  - first:
+      213: 2124178447883317013
+    second: Desaturated Charcoal Stone Banner_33
+  - first:
+      213: 560705089692681555
+    second: Desaturated Charcoal Stone Banner_34
+  - first:
+      213: -8801020793837465299
+    second: Desaturated Charcoal Stone Banner_35
+  - first:
+      213: -6585594245256230485
+    second: Desaturated Charcoal Stone Banner_36
+  - first:
+      213: -5520112466663705045
+    second: Desaturated Charcoal Stone Banner_37
+  - first:
+      213: -676384156867448672
+    second: Desaturated Charcoal Stone Banner_38
+  - first:
+      213: 1862559233263110368
+    second: Desaturated Charcoal Stone Banner_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 21
+        width: 2115
+        height: 667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7032f41d6a93d10800000000000000
+      internalID: 2105897718678488999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_1
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 655
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99cbf5a68c1c3f980800000000000000
+      internalID: -8506242204650455911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_2
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 659
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c757926136fa84920800000000000000
+      internalID: 2974820393986651516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_3
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 608
+        width: 38
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b51a9c987c8b51c0800000000000000
+      internalID: -4513859751857482316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_4
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 604
+        width: 107
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d987fc4cd873060800000000000000
+      internalID: 6933166027794062637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_5
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 667
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aace633bd14197e90800000000000000
+      internalID: -7027563625741620054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_6
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 651
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c355447b20390b70800000000000000
+      internalID: 8865670304647959493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_7
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 677
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b98f5f92e8af5930800000000000000
+      internalID: 4134208674239318454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_8
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 663
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc18a6d427c49f70800000000000000
+      internalID: 9193191700404116658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_9
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 675
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54f87deabcbcc780800000000000000
+      internalID: -8661340472306240419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_10
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 604
+        width: 122
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e305346ca1dd59340800000000000000
+      internalID: 4870041679136247870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_11
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 624
+        width: 91
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d43e61934a44bd0800000000000000
+      internalID: -2646810115882922657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_12
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 673
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4dbd7c962696610800000000000000
+      internalID: 1614930147853194446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_13
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 673
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bec3d2f9f3fa7c20800000000000000
+      internalID: 3205142339673902776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_14
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 618
+        width: 94
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43556fed2c222efd0800000000000000
+      internalID: -2314249038155328204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_15
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 682
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f149ce99c47fe7940800000000000000
+      internalID: 5295942120206275615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_16
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 669
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc84fcfe395487150800000000000000
+      internalID: 5870518615963289805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_17
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 632
+        width: 48
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30d5ca5e1023ac10800000000000000
+      internalID: 2063528369009840188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_18
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 675
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0188d516e6fe7a60800000000000000
+      internalID: 7673842283155325194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_19
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 675
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e10362e4ac0884a0800000000000000
+      internalID: -6591004152344411678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_20
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 664
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b92099cbb856a9b0800000000000000
+      internalID: -5069266766995117644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_21
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 671
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb9dbc1dba85a2b0800000000000000
+      internalID: -5573896418965480511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_22
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 664
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b3e201b95fb7ab0800000000000000
+      internalID: -5009140114179343470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_23
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 651
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791f10fed825ec340800000000000000
+      internalID: 4885933415297315223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_24
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 665
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18c49c1bce84e0e0800000000000000
+      internalID: -2241509711514646498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_25
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 612
+        width: 98
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4191710359ab7e3f0800000000000000
+      internalID: -871522852953188076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_26
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 680
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c302df1e55d9c00800000000000000
+      internalID: 908977128901459076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_27
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 640
+        width: 104
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c96bda088da9a110800000000000000
+      internalID: 1272739169518184900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_28
+      rect:
+        serializedVersion: 2
+        x: 1817
+        y: 682
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461ddc858f5726310800000000000000
+      internalID: 1396808543940497764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_29
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 681
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6580da41a71469a0800000000000000
+      internalID: -6240837202116311700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_30
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 675
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec0b21354fc46840800000000000000
+      internalID: 5216522164486474987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_31
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 677
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab32b4eb5e5e9b5c0800000000000000
+      internalID: -4199072402643409990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_32
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 632
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0e4c3e15c8fbca0800000000000000
+      internalID: -5998921895292641052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_33
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 675
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f20a14b099a7d10800000000000000
+      internalID: 2124178447883317013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_34
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 681
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355c2eeee4608c700800000000000000
+      internalID: 560705089692681555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_35
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 665
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21dd72c73e7cd580800000000000000
+      internalID: -8801020793837465299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_36
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 671
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba945a80de44b94a0800000000000000
+      internalID: -6585594245256230485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_37
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 669
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26fd4855fe9463b0800000000000000
+      internalID: -5520112466663705045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 5
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0b63661300d96f0800000000000000
+      internalID: -676384156867448672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desaturated Charcoal Stone Banner_39
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 47
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e885cf11c329d910800000000000000
+      internalID: 1862559233263110368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Desaturated Charcoal Stone Banner_0: 2105897718678488999
+      Desaturated Charcoal Stone Banner_1: -8506242204650455911
+      Desaturated Charcoal Stone Banner_10: 4870041679136247870
+      Desaturated Charcoal Stone Banner_11: -2646810115882922657
+      Desaturated Charcoal Stone Banner_12: 1614930147853194446
+      Desaturated Charcoal Stone Banner_13: 3205142339673902776
+      Desaturated Charcoal Stone Banner_14: -2314249038155328204
+      Desaturated Charcoal Stone Banner_15: 5295942120206275615
+      Desaturated Charcoal Stone Banner_16: 5870518615963289805
+      Desaturated Charcoal Stone Banner_17: 2063528369009840188
+      Desaturated Charcoal Stone Banner_18: 7673842283155325194
+      Desaturated Charcoal Stone Banner_19: -6591004152344411678
+      Desaturated Charcoal Stone Banner_2: 2974820393986651516
+      Desaturated Charcoal Stone Banner_20: -5069266766995117644
+      Desaturated Charcoal Stone Banner_21: -5573896418965480511
+      Desaturated Charcoal Stone Banner_22: -5009140114179343470
+      Desaturated Charcoal Stone Banner_23: 4885933415297315223
+      Desaturated Charcoal Stone Banner_24: -2241509711514646498
+      Desaturated Charcoal Stone Banner_25: -871522852953188076
+      Desaturated Charcoal Stone Banner_26: 908977128901459076
+      Desaturated Charcoal Stone Banner_27: 1272739169518184900
+      Desaturated Charcoal Stone Banner_28: 1396808543940497764
+      Desaturated Charcoal Stone Banner_29: -6240837202116311700
+      Desaturated Charcoal Stone Banner_3: -4513859751857482316
+      Desaturated Charcoal Stone Banner_30: 5216522164486474987
+      Desaturated Charcoal Stone Banner_31: -4199072402643409990
+      Desaturated Charcoal Stone Banner_32: -5998921895292641052
+      Desaturated Charcoal Stone Banner_33: 2124178447883317013
+      Desaturated Charcoal Stone Banner_34: 560705089692681555
+      Desaturated Charcoal Stone Banner_35: -8801020793837465299
+      Desaturated Charcoal Stone Banner_36: -6585594245256230485
+      Desaturated Charcoal Stone Banner_37: -5520112466663705045
+      Desaturated Charcoal Stone Banner_38: -676384156867448672
+      Desaturated Charcoal Stone Banner_39: 1862559233263110368
+      Desaturated Charcoal Stone Banner_4: 6933166027794062637
+      Desaturated Charcoal Stone Banner_5: -7027563625741620054
+      Desaturated Charcoal Stone Banner_6: 8865670304647959493
+      Desaturated Charcoal Stone Banner_7: 4134208674239318454
+      Desaturated Charcoal Stone Banner_8: 9193191700404116658
+      Desaturated Charcoal Stone Banner_9: -8661340472306240419
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
