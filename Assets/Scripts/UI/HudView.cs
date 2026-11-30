@@ -15,14 +15,14 @@ public class HudView : MonoBehaviour
 
     readonly List<GameObject> rivalTiles = new List<GameObject>();
 
-    public void Show(Match match, int rivalIndex)
+    public void Show(IGameSession session, int rivalIndex)
     {
-        int rivalCount = match.GetPlayer(rivalIndex).Hand.Count;
-        scoreText.text = GameTexts.Score(match);
-        turnText.text = GameTexts.Turn(match.CurrentPlayerIndex);
+        int rivalCount = session.GetHandCount(rivalIndex);
+        scoreText.text = GameTexts.Score(session);
+        turnText.text = GameTexts.Turn(session);
         rivalText.text = GameTexts.RivalHand(rivalIndex, rivalCount);
-        poolText.text = GameTexts.Pool(match.PoolCount);
-        poolStack.SetActive(match.PoolCount > 0);
+        poolText.text = GameTexts.Pool(session.PoolCount);
+        poolStack.SetActive(session.PoolCount > 0);
         ShowRivalTiles(rivalCount);
     }
 

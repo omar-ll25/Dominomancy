@@ -10,12 +10,12 @@ public class GameController : MonoBehaviour
     [SerializeField] RoundEndPanelView roundEndPanel;
     [SerializeField] int targetScore = DominomancyRules.DefaultTargetScore;
 
-    Match match;
+    IGameSession session;
     Tile selectedTile;
     bool flipped;
     string lastEvent;
 
-    int LocalPlayerIndex => match.CurrentPlayerIndex;
+    public int TargetScore => targetScore;
 
     void OnEnable()
     {
@@ -37,46 +37,46 @@ public class GameController : MonoBehaviour
         roundEndPanel.ContinueClicked -= Continue;
     }
 
-    void Start()
+    public void BeginSession(IGameSession newSession)
     {
-        StartMatch();
+        EndSession();
+        session = newSession;
+        session.RoundStarted += ResetScreen;
+        session.TurnStarted += OnTurnStarted;
+        session.TilePlayed += OnTilePlayed;
+        session.TileDrawn += OnTileDrawn;
+        session.TurnPassed += OnTurnPassed;
+        session.MoveRejected += OnMoveRejected;
+        session.RoundEnded += OnRoundEnded;
     }
 
-    void StartMatch()
+    public void EndSession()
     {
-        match = new Match(new DominomancyRules(targetScore));
-        Observe(match);
-        StartRound();
+        if (session != null)
+        {
+            session.RoundStarted -= ResetScreen;
+            session.TurnStarted -= OnTurnStarted;
+            session.TilePlayed -= OnTilePlayed;
+            session.TileDrawn -= OnTileDrawn;
+            session.TurnPassed -= OnTurnPassed;
+            session.MoveRejected -= OnMoveRejected;
+            session.RoundEnded -= OnRoundEnded;
+            session = null;
+        }
+        ResetScreen();
     }
 
-    void Observe(Match observed)
-    {
-        observed.TurnStarted += OnTurnStarted;
-        observed.TilePlayed += OnTilePlayed;
-        observed.TileDrawn += OnTileDrawn;
-        observed.TurnPassed += OnTurnPassed;
-        observed.MoveRejected += OnMoveRejected;
-        observed.RoundEnded += OnRoundEnded;
-    }
-
-    void StartRound()
+    void ResetScreen()
     {
         lastEvent = null;
+        ClearSelection();
         errorPanel.Hide();
         roundEndPanel.Hide();
-        match.StartRound();
     }
 
     void Continue()
     {
-        if (match.IsOver)
-        {
-            StartMatch();
-        }
-        else
-        {
-            StartRound();
-        }
+        session.Continue();
     }
 
     void SelectTile(Tile tile)
@@ -97,24 +97,21 @@ public class GameController : MonoBehaviour
     {
         if (selectedTile != null)
         {
-            Send(new PlayTileCommand(LocalPlayerIndex, selectedTile.Id, end, flipped));
+            errorPanel.Hide();
+            session.Play(selectedTile.Id, end, flipped);
         }
     }
 
     void Meditate()
     {
-        Send(new MeditateCommand(LocalPlayerIndex));
+        errorPanel.Hide();
+        session.Meditate();
     }
 
     void Pass()
     {
-        Send(new PassCommand(LocalPlayerIndex));
-    }
-
-    void Send(IGameCommand command)
-    {
         errorPanel.Hide();
-        match.Execute(command);
+        session.Pass();
     }
 
     void OnTurnStarted(int playerIndex)
@@ -142,14 +139,14 @@ public class GameController : MonoBehaviour
 
     void OnMoveRejected(MoveResult result)
     {
-        errorPanel.Show(GameTexts.Error(result, match.Rules));
+        errorPanel.Show(GameTexts.Error(result, session.Rules));
     }
 
     void OnRoundEnded(RoundResult result)
     {
         ClearSelection();
         Refresh();
-        roundEndPanel.Show(result, match);
+        roundEndPanel.Show(result, session);
     }
 
     void ClearSelection()
@@ -160,22 +157,24 @@ public class GameController : MonoBehaviour
 
     void Refresh()
     {
-        int rivalIndex = Match.PlayerCount - 1 - LocalPlayerIndex;
-        handView.Show(match.GetPlayer(LocalPlayerIndex).Hand, selectedTile, flipped);
-        boardView.Show(match.Board);
-        hudView.Show(match, rivalIndex);
+        int rivalIndex = Match.PlayerCount - 1 - session.LocalPlayerIndex;
+        handView.Show(session.LocalHand, selectedTile, flipped);
+        boardView.Show(session.Board);
+        hudView.Show(session, rivalIndex);
         hudView.ShowInfo(GetInfo());
-        actionBar.Show(match, selectedTile != null);
+        actionBar.Show(session, selectedTile != null);
     }
 
     string GetInfo()
     {
         if (selectedTile != null)
         {
-            return match.Board.IsEmpty
+            return session.Board.IsEmpty
                 ? GameTexts.FirstTilePreview(selectedTile, flipped)
                 : GameTexts.Preview(selectedTile, flipped);
         }
-        return lastEvent == null ? GameTexts.ChooseTile : $"{lastEvent} {GameTexts.ChooseTile}";
+        bool isLocalTurn = session.CurrentPlayerIndex == session.LocalPlayerIndex;
+        string prompt = isLocalTurn ? GameTexts.ChooseTile : GameTexts.WaitTurn;
+        return lastEvent == null ? prompt : $"{lastEvent} {prompt}";
     }
 }

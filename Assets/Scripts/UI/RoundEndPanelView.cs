@@ -17,11 +17,11 @@ public class RoundEndPanelView : MonoBehaviour
         continueButton.onClick.AddListener(() => ContinueClicked?.Invoke());
     }
 
-    public void Show(RoundResult result, Match match)
+    public void Show(RoundResult result, IGameSession session)
     {
-        titleText.text = GameTexts.RoundTitle(result, match.IsOver);
-        detailText.text = GameTexts.RoundDetail(result, match);
-        buttonText.text = match.IsOver ? GameTexts.NewMatch : GameTexts.NextRound;
+        titleText.text = GameTexts.RoundTitle(result, session.IsOver);
+        detailText.text = GameTexts.RoundDetail(result, session);
+        buttonText.text = session.IsOver ? GameTexts.NewMatch : GameTexts.NextRound;
         gameObject.SetActive(true);
     }
 

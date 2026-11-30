@@ -27,14 +27,14 @@ public class ActionBarView : MonoBehaviour
         rightButton.onClick.AddListener(() => EndClicked?.Invoke(BoardEnd.Right));
     }
 
-    public void Show(Match match, bool hasSelection)
+    public void Show(IGameSession session, bool hasSelection)
     {
-        meditateButton.interactable = match.CanMeditate;
-        passButton.interactable = match.CanPass;
+        meditateButton.interactable = session.CanMeditate;
+        passButton.interactable = session.CanPass;
         flipButton.interactable = hasSelection;
         leftButton.interactable = hasSelection;
         rightButton.interactable = hasSelection;
-        leftText.text = GameTexts.LeftEnd(match.Board);
-        rightText.text = GameTexts.RightEnd(match.Board);
+        leftText.text = GameTexts.LeftEnd(session.Board);
+        rightText.text = GameTexts.RightEnd(session.Board);
     }
 }

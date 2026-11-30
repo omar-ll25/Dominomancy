@@ -6,6 +6,12 @@ public static class GameTexts
     public const string NewMatch = "Nueva partida";
     public const string DrawnRound = "Ronda empatada";
     public const string ChooseTile = "Elige una ficha de tu mano.";
+    public const string WaitTurn = "Espera tu turno.";
+    public const string Connecting = "Conectando...";
+    public const string WaitingRival = "Esperando rival...";
+    public const string RivalLeft = "El rival se desconectó.";
+    public const string ConnectionFailed = "No se pudo conectar con el servidor.";
+    public const string MissingAppId = "Falta el App ID de Photon.";
 
     static readonly Dictionary<Domain, string> DomainNames = new Dictionary<Domain, string>
     {
@@ -42,16 +48,28 @@ public static class GameTexts
         return $"Jugador {playerIndex + 1}";
     }
 
-    public static string Score(Match match)
+    public static string Score(IGameSession session)
     {
-        string first = $"{PlayerName(0)}: {match.GetPlayer(0).Score}";
-        string second = $"{PlayerName(1)}: {match.GetPlayer(1).Score}";
-        return $"{first}\n{second}\nRonda {match.RoundNumber} · Meta: {match.Rules.TargetScore}";
+        string first = $"{PlayerName(0)}: {session.GetScore(0)}";
+        string second = $"{PlayerName(1)}: {session.GetScore(1)}";
+        return $"{first}\n{second}\nRonda {session.RoundNumber} · Meta: {session.Rules.TargetScore}";
     }
 
-    public static string Turn(int playerIndex)
+    public static string Turn(IGameSession session)
     {
-        return $"Turno del {PlayerName(playerIndex)}";
+        string player = PlayerName(session.CurrentPlayerIndex);
+        bool isOwnTurn = session.CurrentPlayerIndex == session.LocalPlayerIndex;
+        return isOwnTurn ? $"Tu turno · {player}" : $"Turno del {player}";
+    }
+
+    public static string Disconnected(string cause)
+    {
+        return $"Se perdió la conexión ({cause}).";
+    }
+
+    public static string JoinFailed(string reason)
+    {
+        return $"No se pudo entrar a una sala ({reason}).";
     }
 
     public static string RivalHand(int playerIndex, int count)
@@ -114,9 +132,9 @@ public static class GameTexts
         return $"¡{PlayerName(result.WinnerIndex)} gana {prize}!";
     }
 
-    public static string RoundDetail(RoundResult result, Match match)
+    public static string RoundDetail(RoundResult result, IGameSession session)
     {
-        string score = $"Marcador: {match.GetPlayer(0).Score} - {match.GetPlayer(1).Score}";
+        string score = $"Marcador: {session.GetScore(0)} - {session.GetScore(1)}";
         return $"{Reason(result)}\n{score}";
     }
 
