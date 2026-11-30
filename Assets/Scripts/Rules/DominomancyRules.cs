@@ -1,10 +1,19 @@
-using System;
 using System.Collections.Generic;
 
 public class DominomancyRules : IRuleSet
 {
     public const int DefaultHandSize = 6;
     public const int DefaultTargetScore = 10;
+
+    public static readonly Domain[] AllDomains =
+    {
+        Domain.Fire,
+        Domain.Air,
+        Domain.Electricity,
+        Domain.Water,
+        Domain.Light,
+        Domain.Darkness
+    };
 
     static readonly Dominance[] Dominances =
     {
@@ -69,12 +78,11 @@ public class DominomancyRules : IRuleSet
 
     void AddBaseTiles(List<Tile> tiles)
     {
-        Domain[] domains = GetDomains();
-        for (int i = 0; i < domains.Length; i++)
+        for (int i = 0; i < AllDomains.Length; i++)
         {
-            for (int j = i; j < domains.Length; j++)
+            for (int j = i; j < AllDomains.Length; j++)
             {
-                tiles.Add(new Tile(tiles.Count, domains[i], domains[j]));
+                tiles.Add(new Tile(tiles.Count, AllDomains[i], AllDomains[j]));
             }
         }
     }
@@ -85,10 +93,5 @@ public class DominomancyRules : IRuleSet
         {
             tiles.Add(new Tile(tiles.Count, domain, domain));
         }
-    }
-
-    static Domain[] GetDomains()
-    {
-        return (Domain[])Enum.GetValues(typeof(Domain));
     }
 }

@@ -2,6 +2,8 @@ using System.Collections.Generic;
 
 public static class GameTexts
 {
+    public const string Next = "Siguiente";
+    public const string Close = "Cerrar";
     public const string NextRound = "Siguiente ronda";
     public const string NewMatch = "Nueva partida";
     public const string DrawnRound = "Ronda empatada";
@@ -36,6 +38,45 @@ public static class GameTexts
         { MoveError.MatchOver, "La partida ya terminó." }
     };
 
+    public static string[] TutorialPages(int targetScore)
+    {
+        return new[]
+        {
+            "Objetivo: quédate sin fichas antes que tu rival.",
+            "Cada mitad de ficha es un dominio. Solo puedes conectar una ficha si su dominio vence al dominio expuesto.",
+            "En tu turno: juega una ficha (elígela, gírala si quieres y elige el extremo) o medita para robar una. Solo puedes pasar después de meditar o si el pozo está vacío.",
+            $"Fin de ronda: gana quien se queda sin fichas y anota las fichas del rival; si se tranca, gana quien tenga menos y anota la diferencia. La partida es a {targetScore} puntos."
+        };
+    }
+
+    public static string DomainName(Domain domain)
+    {
+        return DomainNames[domain];
+    }
+
+    public static string DominanceList(IRuleSet rules)
+    {
+        List<string> lines = new List<string>();
+        foreach (Domain winner in DominomancyRules.AllDomains)
+        {
+            lines.Add($"{DomainName(winner)} vence a {Victims(winner, rules)}");
+        }
+        return string.Join("\n", lines);
+    }
+
+    static string Victims(Domain winner, IRuleSet rules)
+    {
+        List<string> victims = new List<string>();
+        foreach (Domain loser in DominomancyRules.AllDomains)
+        {
+            if (rules.Beats(winner, loser))
+            {
+                victims.Add(DomainName(loser));
+            }
+        }
+        return string.Join(" y a ", victims);
+    }
+
     public static string Error(MoveResult result, IRuleSet rules)
     {
         return result.Error == MoveError.DoesNotBeat
@@ -48,11 +89,14 @@ public static class GameTexts
         return $"Jugador {playerIndex + 1}";
     }
 
-    public static string Score(IGameSession session)
+    public static string RoundInfo(IGameSession session)
     {
-        string first = $"{PlayerName(0)}: {session.GetScore(0)}";
-        string second = $"{PlayerName(1)}: {session.GetScore(1)}";
-        return $"{first}\n{second}\nRonda {session.RoundNumber} · Meta: {session.Rules.TargetScore}";
+        return $"Ronda {session.RoundNumber} · Meta: {session.Rules.TargetScore}";
+    }
+
+    public static string Points(int points)
+    {
+        return points == 1 ? "1 punto" : $"{points} puntos";
     }
 
     public static string Turn(IGameSession session)
@@ -70,17 +114,6 @@ public static class GameTexts
     public static string JoinFailed(string reason)
     {
         return $"No se pudo entrar a una sala ({reason}).";
-    }
-
-    public static string RivalHand(int playerIndex, int count)
-    {
-        string tiles = count == 1 ? "1 ficha" : $"{count} fichas";
-        return $"{PlayerName(playerIndex)}: {tiles}";
-    }
-
-    public static string Pool(int count)
-    {
-        return $"Pozo: {count}";
     }
 
     public static string LeftEnd(Board board)
@@ -138,6 +171,13 @@ public static class GameTexts
         return $"{Reason(result)}\n{score}";
     }
 
+    public static string RoundStats(RoundTelemetry telemetry)
+    {
+        int seconds = telemetry.DurationSeconds;
+        string duration = $"{(seconds / 60).ToString("00")}:{(seconds % 60).ToString("00")}";
+        return $"Turnos: {telemetry.Turns} · Meditaciones: {telemetry.TotalDraws} · Jugadas inválidas: {telemetry.InvalidAttempts} · Duración: {duration}";
+    }
+
     static string DoesNotBeat(MoveResult result, IRuleSet rules)
     {
         string attacker = DomainNames[result.AttackingDomain];
@@ -160,8 +200,7 @@ public static class GameTexts
         string cause = result.IsBlocked
             ? "Juego trancado: gana quien tiene menos fichas."
             : "Se quedó sin fichas.";
-        string points = result.Points == 1 ? "1 punto" : $"{result.Points} puntos";
-        return $"{cause}\nSuma {points}.";
+        return $"{cause}\nSuma {Points(result.Points)}.";
     }
 
     static string End(string name, Board board, BoardEnd end)

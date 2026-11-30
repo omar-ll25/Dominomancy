@@ -1,5 +1,4 @@
 using System;
-using System.Linq;
 using Photon.Pun;
 using UnityEngine;
 using PhotonPlayer = Photon.Realtime.Player;
@@ -260,7 +259,11 @@ public class NetworkGameManager : MonoBehaviourPun
 
     void SendHand(Player player, PhotonPlayer owner)
     {
-        int[] tileIds = player.Hand.Select(tile => tile.Id).ToArray();
+        int[] tileIds = new int[player.Hand.Count];
+        for (int i = 0; i < tileIds.Length; i++)
+        {
+            tileIds[i] = player.Hand[i].Id;
+        }
         photonView.RPC(nameof(RpcReceiveHand), owner, tileIds);
     }
 }

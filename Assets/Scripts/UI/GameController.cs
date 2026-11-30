@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class GameController : MonoBehaviour
 {
@@ -8,8 +9,11 @@ public class GameController : MonoBehaviour
     [SerializeField] ActionBarView actionBar;
     [SerializeField] ErrorPanelView errorPanel;
     [SerializeField] RoundEndPanelView roundEndPanel;
+    [SerializeField] Button domainsButton;
+    [SerializeField] InfoPanelView domainsPanel;
     [SerializeField] int targetScore = DominomancyRules.DefaultTargetScore;
 
+    readonly RoundTelemetry telemetry = new RoundTelemetry();
     IGameSession session;
     Tile selectedTile;
     bool flipped;
@@ -25,6 +29,7 @@ public class GameController : MonoBehaviour
         actionBar.FlipClicked += Flip;
         actionBar.EndClicked += PlaySelectedTile;
         roundEndPanel.ContinueClicked += Continue;
+        domainsButton.onClick.AddListener(domainsPanel.Show);
     }
 
     void OnDisable()
@@ -35,13 +40,14 @@ public class GameController : MonoBehaviour
         actionBar.FlipClicked -= Flip;
         actionBar.EndClicked -= PlaySelectedTile;
         roundEndPanel.ContinueClicked -= Continue;
+        domainsButton.onClick.RemoveListener(domainsPanel.Show);
     }
 
     public void BeginSession(IGameSession newSession)
     {
         EndSession();
         session = newSession;
-        session.RoundStarted += ResetScreen;
+        session.RoundStarted += OnRoundStarted;
         session.TurnStarted += OnTurnStarted;
         session.TilePlayed += OnTilePlayed;
         session.TileDrawn += OnTileDrawn;
@@ -54,7 +60,7 @@ public class GameController : MonoBehaviour
     {
         if (session != null)
         {
-            session.RoundStarted -= ResetScreen;
+            session.RoundStarted -= OnRoundStarted;
             session.TurnStarted -= OnTurnStarted;
             session.TilePlayed -= OnTilePlayed;
             session.TileDrawn -= OnTileDrawn;
@@ -66,12 +72,26 @@ public class GameController : MonoBehaviour
         ResetScreen();
     }
 
+    void OnRoundStarted()
+    {
+        ResetScreen();
+        telemetry.StartRound(session.RoundNumber);
+        domainsButton.gameObject.SetActive(true);
+    }
+
     void ResetScreen()
     {
         lastEvent = null;
         ClearSelection();
         errorPanel.Hide();
         roundEndPanel.Hide();
+        HideDomains();
+    }
+
+    void HideDomains()
+    {
+        domainsButton.gameObject.SetActive(false);
+        domainsPanel.Hide();
     }
 
     void Continue()
@@ -116,6 +136,7 @@ public class GameController : MonoBehaviour
 
     void OnTurnStarted(int playerIndex)
     {
+        telemetry.RecordTurn();
         ClearSelection();
         Refresh();
     }
@@ -127,6 +148,7 @@ public class GameController : MonoBehaviour
 
     void OnTileDrawn(int playerIndex)
     {
+        telemetry.RecordDraw(playerIndex);
         lastEvent = GameTexts.Meditated(playerIndex);
         ClearSelection();
         Refresh();
@@ -139,14 +161,18 @@ public class GameController : MonoBehaviour
 
     void OnMoveRejected(MoveResult result)
     {
+        telemetry.RecordInvalidAttempt();
         errorPanel.Show(GameTexts.Error(result, session.Rules));
     }
 
     void OnRoundEnded(RoundResult result)
     {
+        telemetry.EndRound(result);
+        Debug.Log(telemetry.ToCsv());
+        HideDomains();
         ClearSelection();
         Refresh();
-        roundEndPanel.Show(result, session);
+        roundEndPanel.Show(result, session, telemetry);
     }
 
     void ClearSelection()

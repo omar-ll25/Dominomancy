@@ -1,6 +1,7 @@
 using Photon.Pun;
 using Photon.Realtime;
 using UnityEngine;
+using UnityEngine.UI;
 using PhotonPlayer = Photon.Realtime.Player;
 
 public class NetworkLauncher : MonoBehaviourPunCallbacks
@@ -11,6 +12,7 @@ public class NetworkLauncher : MonoBehaviourPunCallbacks
     [SerializeField] ConnectionMenuView menu;
     [SerializeField] GameController gameController;
     [SerializeField] NetworkGameManager gameManager;
+    [SerializeField] Button leaveButton;
 
     bool isOnline;
 
@@ -18,6 +20,8 @@ public class NetworkLauncher : MonoBehaviourPunCallbacks
     {
         base.OnEnable();
         menu.SearchClicked += SearchMatch;
+        menu.CancelClicked += LeaveToMenu;
+        leaveButton.onClick.AddListener(LeaveToMenu);
         gameManager.SessionStarted += OnSessionStarted;
     }
 
@@ -25,6 +29,8 @@ public class NetworkLauncher : MonoBehaviourPunCallbacks
     {
         base.OnDisable();
         menu.SearchClicked -= SearchMatch;
+        menu.CancelClicked -= LeaveToMenu;
+        leaveButton.onClick.RemoveListener(LeaveToMenu);
         gameManager.SessionStarted -= OnSessionStarted;
     }
 
@@ -50,6 +56,11 @@ public class NetworkLauncher : MonoBehaviourPunCallbacks
         {
             Connect();
         }
+    }
+
+    public void LeaveToMenu()
+    {
+        ReturnToMenu(string.Empty);
     }
 
     public override void OnConnectedToMaster()

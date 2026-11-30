@@ -12,18 +12,28 @@ public class HudView : MonoBehaviour
     [SerializeField] GameObject tileBackPrefab;
     [SerializeField] TMP_Text poolText;
     [SerializeField] GameObject poolStack;
+    [SerializeField] PlayerMarkerView[] playerMarkers;
 
     readonly List<GameObject> rivalTiles = new List<GameObject>();
 
     public void Show(IGameSession session, int rivalIndex)
     {
         int rivalCount = session.GetHandCount(rivalIndex);
-        scoreText.text = GameTexts.Score(session);
+        scoreText.text = GameTexts.RoundInfo(session);
         turnText.text = GameTexts.Turn(session);
-        rivalText.text = GameTexts.RivalHand(rivalIndex, rivalCount);
-        poolText.text = GameTexts.Pool(session.PoolCount);
+        rivalText.text = rivalCount.ToString();
+        poolText.text = session.PoolCount.ToString();
         poolStack.SetActive(session.PoolCount > 0);
         ShowRivalTiles(rivalCount);
+        ShowPlayerMarkers(session);
+    }
+
+    void ShowPlayerMarkers(IGameSession session)
+    {
+        for (int i = 0; i < playerMarkers.Length; i++)
+        {
+            playerMarkers[i].Show(i, session.GetScore(i), i == session.CurrentPlayerIndex);
+        }
     }
 
     public void ShowInfo(string info)
